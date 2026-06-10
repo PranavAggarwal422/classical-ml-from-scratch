@@ -1,0 +1,13 @@
+```txt
+# Numerical computations
+numpy
+
+# Visualization
+matplotlib
+
+# Used Only for:
+# - fetch_openml (MNIST loading)
+# - TSNE visualization
+# - Lasso regression
+scikit-learn
+```
